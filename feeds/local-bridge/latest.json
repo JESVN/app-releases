@@ -1,11 +1,11 @@
 {
   "version": "0.4.16",
-  "url": "https://github.com/JESVN/local-bridge-releases/releases/download/v0.4.16/LocalBridge-Setup-0.4.16.exe",
+  "url": "https://github.com/JESVN/app-releases/releases/download/v0.4.16/LocalBridge-Setup-0.4.16.exe",
   "sha256": "8f85bf35111202cf3141d30b7adf3408a96db8f2a7fc50a6b3ce94d2601f77fa",
   "size": 122368840,
   "notes": "- AI 协作与共享记忆：新增「记忆」页和「信箱」页，多个 AI 可以共用会话历史、交接摘要和留言；支持语义搜索（按意思找，不只靠关键词），会话导入覆盖更多 AI 工具，云端导出包也能导入。 - ask_agent 更聪明：可以按成本和擅长自动选 AI，失败时自动换下一家重试，连败的 AI 会暂停一阵。 - 自动会话摘要：后台自动给会话生成摘要，方便快速回顾。",
   "published": "2026-12-11T09:10:16+00:00",
-  "release_url": "https://github.com/JESVN/local-bridge-releases/releases/tag/v0.4.16",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/v0.4.16",
   "changelog": [
     {
       "version": "0.4.16",
