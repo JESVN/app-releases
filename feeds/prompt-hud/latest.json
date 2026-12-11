@@ -1,12 +1,25 @@
 {
-  "version": "0.1.8",
-  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.8/Prompt.HUD_0.1.8_x64-setup.exe",
-  "sha256": "494e87bce01686cef7db357eed2c0a3176031ab4f273132160487af4ba1d1737",
-  "size": 1829440,
-  "notes": "分类可以拖动排序，「立即安装」按钮和「检查更新」一个样。",
-  "published": "2026-12-11T19:27:53+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.8",
+  "version": "0.1.9",
+  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.9/Prompt.HUD_0.1.9_x64-setup.exe",
+  "sha256": "8cfd4be26148b135afe9a51ec33b6304d4b5a3156f3345c0fd3187a680c80197",
+  "size": 1830104,
+  "notes": "修复更新小气泡偶尔缺一块。",
+  "published": "2026-12-11T19:40:16+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.9",
   "changelog": [
+    {
+      "version": "0.1.9",
+      "date": "2026-12-12",
+      "summary": "修复更新小气泡偶尔缺一块。",
+      "sections": [
+        {
+          "title": "修复",
+          "items": [
+            "一键更新时右下角的小气泡偶尔只显示一部分、像被别的窗口挡住：现在等气泡完整画好再显示，每一步变化都整张重画"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.1.8",
       "date": "2026-12-12",
