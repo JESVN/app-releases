@@ -1,12 +1,25 @@
 {
-  "version": "0.4.18",
-  "url": "https://github.com/JESVN/app-releases/releases/download/v0.4.18/LocalBridge-Setup-0.4.18.exe",
-  "sha256": "555136dfadeda6963a3febd472f1a15496ce908ce3d9c8a6b43b64dd184a2b34",
-  "size": 122636362,
-  "notes": "- 更新说明的分类一眼能分清了：新增、改进、修复、已知问题、安装提示各有自己的颜色和图标，做成醒目的标签，不再是几个接近的小圆点；深色和浅色主题下都清楚。",
-  "published": "2026-12-11T16:25:42+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/v0.4.18",
+  "version": "0.4.19",
+  "url": "https://github.com/JESVN/app-releases/releases/download/v0.4.19/LocalBridge-Setup-0.4.19.exe",
+  "sha256": "83b6a33a32866a79305ab134884a76b0f2b43e1e5a2e06023ed5d4198c1b2238",
+  "size": 122605642,
+  "notes": "- 记忆和信箱支持 Alma 了：Alma 里的会话会自动导入共享记忆（无痕会话不导），可以和其他 AI 的会话一起搜、一起交接；ask_agent 也可以直接问 Alma——注意问的时候 Alma 应用需要在运行，没开会明确提示先打开它，不会擅自拉起界面。接入 AI 的说明里加了 Alma 页签，写清了在 Alma 里手动添加本机桥的步骤。",
+  "published": "2026-12-11T17:26:26+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/v0.4.19",
   "changelog": [
+    {
+      "version": "0.4.19",
+      "date": "2026-12-12",
+      "summary": "",
+      "sections": [
+        {
+          "title": "新增",
+          "items": [
+            "记忆和信箱支持 Alma 了：Alma 里的会话会自动导入共享记忆（无痕会话不导），可以和其他 AI 的会话一起搜、一起交接；ask_agent 也可以直接问 Alma——注意问的时候 Alma 应用需要在运行，没开会明确提示先打开它，不会擅自拉起界面。接入 AI 的说明里加了 Alma 页签，写清了在 Alma 里手动添加本机桥的步骤。"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.4.18",
       "date": "2026-12-12",
@@ -165,19 +178,6 @@
           "items": [
             "更新时的悬浮窗改在屏幕中间显示，大小也调合适了，不再有滚动条；更新过程中也不会再闪出终端窗口。",
             "主窗口默认在屏幕中间打开。"
-          ]
-        }
-      ]
-    },
-    {
-      "version": "0.4.9",
-      "date": "2026-11-20",
-      "summary": "",
-      "sections": [
-        {
-          "title": "改进",
-          "items": [
-            "安装包变小了：运行环境里用不上的测试文件和类型存根不再打包，压缩也换了最高档；第一次安装会比以前慢一点，日常更新不受影响。"
           ]
         }
       ]
