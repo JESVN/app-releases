@@ -1,12 +1,26 @@
 {
-  "version": "0.1.4",
-  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.4/Prompt.HUD_0.1.4_x64-setup.exe",
-  "sha256": "51a01b5efddd6eca2fea4303f9fdabe4e5cec1d95b13be5d210369ac34b8260f",
-  "size": 1811934,
-  "notes": "热键面板能排序、能置顶了，鼠标划过不再乱跳；窗口顶部和界面融为一体。",
-  "published": "2026-12-11T17:45:04+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.4",
+  "version": "0.1.5",
+  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.5/Prompt.HUD_0.1.5_x64-setup.exe",
+  "sha256": "c52689b87c375a58e0f213fb5fbedaf4cf3e543a2e4d0f465a615934cafecd5a",
+  "size": 1827807,
+  "notes": "一键更新不再弹系统默认的安装窗口，改为右下角的糖果风小气泡。",
+  "published": "2026-12-11T18:19:07+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.5",
   "changelog": [
+    {
+      "version": "0.1.5",
+      "date": "2026-12-12",
+      "summary": "一键更新不再弹系统默认的安装窗口，改为右下角的糖果风小气泡。",
+      "sections": [
+        {
+          "title": "改进",
+          "items": [
+            "一键更新时，安装程序在后台静默运行，屏幕右下角弹出小气泡显示进度：校验安装包、关闭旧版本、安装新版本、重新打开，装完自动消失。",
+            "更新出错时小气泡会说明原因并重新打开原来的版本，可以点「重试」或「关闭」。"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.1.4",
       "date": "2026-12-12",
