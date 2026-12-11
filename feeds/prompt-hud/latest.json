@@ -1,12 +1,31 @@
 {
-  "version": "0.1.7",
-  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.7/Prompt.HUD_0.1.7_x64-setup.exe",
-  "sha256": "ce21e5ce606aff41d340f3564326c52477e95af3a6275bf3feded56895f83d06",
-  "size": 1828554,
-  "notes": "分类多的时候也能看全、点到每一个分类。",
-  "published": "2026-12-11T19:07:55+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.7",
+  "version": "0.1.8",
+  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.8/Prompt.HUD_0.1.8_x64-setup.exe",
+  "sha256": "494e87bce01686cef7db357eed2c0a3176031ab4f273132160487af4ba1d1737",
+  "size": 1829440,
+  "notes": "分类可以拖动排序，「立即安装」按钮和「检查更新」一个样。",
+  "published": "2026-12-11T19:27:53+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.8",
   "changelog": [
+    {
+      "version": "0.1.8",
+      "date": "2026-12-12",
+      "summary": "分类可以拖动排序，「立即安装」按钮和「检查更新」一个样。",
+      "sections": [
+        {
+          "title": "新增",
+          "items": [
+            "管理窗口左侧的分类可以按住拖动调整顺序，悬停时左边出现拖动把手；热键面板的分类栏和「全部分类」菜单按这个顺序显示"
+          ]
+        },
+        {
+          "title": "改进",
+          "items": [
+            "「检查更新」页的「立即安装」按钮改成和「检查更新」按钮相同的样式和悬停效果"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.1.7",
       "date": "2026-12-12",
