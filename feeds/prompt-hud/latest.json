@@ -1,12 +1,28 @@
 {
-  "version": "0.1.6",
-  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.6/Prompt.HUD_0.1.6_x64-setup.exe",
-  "sha256": "976039bb72fb6c74799e98aa25cc0407a800d37f8e893375cfa1c8e3dacfda0b",
-  "size": 1827878,
-  "notes": "修复更新相关的两个小问题。",
-  "published": "2026-12-11T18:36:56+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.6",
+  "version": "0.1.7",
+  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.7/Prompt.HUD_0.1.7_x64-setup.exe",
+  "sha256": "ce21e5ce606aff41d340f3564326c52477e95af3a6275bf3feded56895f83d06",
+  "size": 1828554,
+  "notes": "分类多的时候也能看全、点到每一个分类。",
+  "published": "2026-12-11T19:07:55+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.7",
   "changelog": [
+    {
+      "version": "0.1.7",
+      "date": "2026-12-12",
+      "summary": "分类多的时候也能看全、点到每一个分类。",
+      "sections": [
+        {
+          "title": "改进",
+          "items": [
+            "热键面板的分类栏放不下时，鼠标停在分类栏上滚动滚轮就能左右滚动",
+            "用 `Tab` 或点选切换分类时，分类栏自动滚到当前分类，不会再藏在边缘外",
+            "分类栏哪一边还有没露出来的分类，哪一边就渐隐提示",
+            "分类放不下时，排序按钮左边多出一个分类数按钮，点开列出全部分类和各自的提示词条数，点一下直接切换"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.1.6",
       "date": "2026-12-12",
