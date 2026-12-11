@@ -1,12 +1,27 @@
 {
-  "version": "0.1.5",
-  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.5/Prompt.HUD_0.1.5_x64-setup.exe",
-  "sha256": "c52689b87c375a58e0f213fb5fbedaf4cf3e543a2e4d0f465a615934cafecd5a",
-  "size": 1827807,
-  "notes": "一键更新不再弹系统默认的安装窗口，改为右下角的糖果风小气泡。",
-  "published": "2026-12-11T18:19:07+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.5",
+  "version": "0.1.6",
+  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.6/Prompt.HUD_0.1.6_x64-setup.exe",
+  "sha256": "976039bb72fb6c74799e98aa25cc0407a800d37f8e893375cfa1c8e3dacfda0b",
+  "size": 1827878,
+  "notes": "修复更新相关的两个小问题。",
+  "published": "2026-12-11T18:36:56+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.6",
   "changelog": [
+    {
+      "version": "0.1.6",
+      "date": "2026-12-12",
+      "summary": "修复更新相关的两个小问题。",
+      "sections": [
+        {
+          "title": "修复",
+          "items": [
+            "有新版本时，左下角「新版本」后面的小红点现在一直显示，不用再悬停或点击才出现",
+            "「立即安装」等粉色按钮悬停时不再闪一下，和「检查更新」按钮一样平滑变色",
+            "更新时如果旧版本迟迟不退出，小气泡按时（12 秒）结束它，不再多等十几秒"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.1.5",
       "date": "2026-12-12",
