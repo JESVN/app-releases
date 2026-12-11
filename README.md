@@ -17,3 +17,4 @@
 ## 应用
 
 - `feeds/local-bridge/` — 本机桥（Local Bridge）
+- `feeds/prompt-hud/` — Prompt HUD（标签 `prompt-hud-vX.Y.Z`）
