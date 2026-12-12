@@ -1,12 +1,25 @@
 {
-  "version": "0.4.22",
-  "url": "https://github.com/JESVN/app-releases/releases/download/v0.4.22/LocalBridge-Setup-0.4.22.exe",
-  "sha256": "9c3b804bc18bebce96e36933cfdee5763a288a8f257dc02613b0db4e1851dbf4",
-  "size": 164886148,
-  "notes": "- 意思指纹回填速度可以自己选了：设置页「记录与通知」里新增「意思指纹回填速度」，默认「自适应降速」——60 秒没碰电脑全速算，人在用电脑时降速一半，不卡桌面；另一档「始终全速」——人在用电脑也全速，约快 1.6 倍，但显卡峰值约 73%，打游戏时可能掉帧。",
-  "published": "2026-12-12T01:08:24+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/v0.4.22",
+  "version": "0.4.23",
+  "url": "https://github.com/JESVN/app-releases/releases/download/v0.4.23/LocalBridge-Setup-0.4.23.exe",
+  "sha256": "29358fd35ea84c369adeba21ad5c5c12b067967ae2b464e95db2bb5eded49092",
+  "size": 129020830,
+  "notes": "- 安装包更小、下载更快了：把运行时用不上的部分裁掉，语义搜索的双模型也不再重复存同一份权重——显卡版和 CPU 版都在，功能和速度都不变，只是包里不存两遍。升级时运行环境会重写一次，属正常现象。",
+  "published": "2026-12-12T03:43:14+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/v0.4.23",
   "changelog": [
+    {
+      "version": "0.4.23",
+      "date": "2026-12-12",
+      "summary": "",
+      "sections": [
+        {
+          "title": "改进",
+          "items": [
+            "安装包更小、下载更快了：把运行时用不上的部分裁掉，语义搜索的双模型也不再重复存同一份权重——显卡版和 CPU 版都在，功能和速度都不变，只是包里不存两遍。升级时运行环境会重写一次，属正常现象。"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.4.22",
       "date": "2026-12-12",
@@ -158,25 +171,6 @@
           "title": "修复",
           "items": [
             "一键更新重启后，窗口现在会自己到前台，不用再点任务栏图标找它。"
-          ]
-        }
-      ]
-    },
-    {
-      "version": "0.4.13",
-      "date": "2026-11-21",
-      "summary": "",
-      "sections": [
-        {
-          "title": "新增",
-          "items": [
-            "每个 AI 可以单独设工作目录了：在它的「权限与令牌」里填（或点选择），改完立即生效；没单独设的仍用设置里的默认工作目录。"
-          ]
-        },
-        {
-          "title": "改进",
-          "items": [
-            "「接入 AI」页重新排版：打开先看到已接入的 AI 列表，点任意一行看详情；连接模板收进每个 AI 的详情里，令牌自动对应，不用再自己选；地址只留一行，旧地址的说明并进小字。概览页右上角的工作目录标题去掉了（每个 AI 可以不一样了）。"
           ]
         }
       ]
