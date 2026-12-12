@@ -1,12 +1,26 @@
 {
-  "version": "0.1.11",
-  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.11/Prompt.HUD_0.1.11_x64-setup.exe",
-  "sha256": "8170c883bb37fc5a67a1639b41553f4237c3dd0a7ccc92ced48173bb87bdaad6",
-  "size": 2077267,
-  "notes": "安装向导变清晰、按钮不再被压扁；侧栏分组更整齐；正文预览改手动打开；热键面板加复制按钮。",
-  "published": "2026-12-12T13:54:36+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.11",
+  "version": "0.1.12",
+  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.12/Prompt.HUD_0.1.12_x64-setup.exe",
+  "sha256": "a606e17a74d045a00a4bf6387c16ecda5a3dc6b46c6fb1a4258f6951cb22b32b",
+  "size": 2079123,
+  "notes": "管理窗口进入多选后，列表上方直接有「全选」按钮，不用先勾一条或按 `Ctrl+A`",
+  "published": "2026-12-12T16:45:48+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.12",
   "changelog": [
+    {
+      "version": "0.1.12",
+      "date": "2026-12-13",
+      "summary": "",
+      "sections": [
+        {
+          "title": "改进",
+          "items": [
+            "管理窗口进入多选后，列表上方直接有「全选」按钮，不用先勾一条或按 `Ctrl+A`",
+            "热键面板选中高亮和操作按钮改成即时响应（参考 Raycast / cmdk 的做法），不再有展开、滑动、淡入的延迟，鼠标扫过列表跟手不僵硬"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.1.11",
       "date": "2026-12-12",
@@ -168,30 +182,6 @@
             "自动更新：启动后和每 6 小时在后台检查新版本，有新版本只在「检查更新」页和托盘菜单提示，不弹窗。",
             "下载显示进度和速度，可随时取消；网络中断会保留进度，下次接着下载。",
             "下载完校验无误才能一键安装，装完自动重新打开，提示词和设置都保留。"
-          ]
-        }
-      ]
-    },
-    {
-      "version": "0.1.2",
-      "date": "2026-12-11",
-      "summary": "",
-      "sections": [
-        {
-          "title": "改进",
-          "items": [
-            "热键面板定位重做：总是出现在输入框正下方、左边对齐；输入框太靠下时自动换到正上方；很高的聊天输入框里贴着光标所在行；多显示器、不同缩放比例下位置正确。",
-            "定位来源更多：普通输入框、浏览器 / Electron，以及微信、QQ 这类自绘应用（读取输入法候选窗位置）。",
-            "拼音搜索更准：如 fsjt 只匹配「反方视角挑刺」这类首字母连续对上的标题。",
-            "界面改版「糖果马卡龙」：奶油粉底、每个分类自动配一种马卡龙色和小图标、胶囊形标签 / 开关 / 下拉、粉色柔光；深色模式改为梅子莓果色，仍跟随系统或在设置里切换。",
-            "热键面板、快速收藏窗口、管理窗口统一新样式，快捷键和操作方式不变。",
-            "新头像「便签宝」，程序图标与托盘图标同步更换。"
-          ]
-        },
-        {
-          "title": "修复",
-          "items": [
-            "同步：还没填完 GitHub / 文件夹 / WebDAV 配置时不再自动同步报错，改为显示「未配置」。"
           ]
         }
       ]
