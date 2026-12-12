@@ -1,12 +1,33 @@
 {
-  "version": "0.1.10",
-  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.10/Prompt.HUD_0.1.10_x64-setup.exe",
-  "sha256": "246284c4f25aa9c15703bb5775c9eefa4ab15909b09bdb2442b2a454cca5381a",
-  "size": 1959362,
-  "notes": "一次大更新：最近删除和历史版本、多选批量处理、热键面板和管理窗口改版、糖果风安装向导。",
-  "published": "2026-12-12T01:54:56+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.10",
+  "version": "0.1.11",
+  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.11/Prompt.HUD_0.1.11_x64-setup.exe",
+  "sha256": "8170c883bb37fc5a67a1639b41553f4237c3dd0a7ccc92ced48173bb87bdaad6",
+  "size": 2077267,
+  "notes": "安装向导变清晰、按钮不再被压扁；侧栏分组更整齐；正文预览改手动打开；热键面板加复制按钮。",
+  "published": "2026-12-12T13:54:36+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.11",
   "changelog": [
+    {
+      "version": "0.1.11",
+      "date": "2026-12-12",
+      "summary": "安装向导变清晰、按钮不再被压扁；侧栏分组更整齐；正文预览改手动打开；热键面板加复制按钮。",
+      "sections": [
+        {
+          "title": "新增",
+          "items": [
+            "热键面板选中行加「复制到剪贴板」按钮（填空表单里也有「复制」），不用插入、不会覆盖输入框里原有的内容；键盘仍是 `Shift+Enter`（表单里 `Ctrl+Shift+Enter`）"
+          ]
+        },
+        {
+          "title": "改进",
+          "items": [
+            "安装向导的插图按高清重绘，100% 到 200% 缩放下都不发糊；底部按钮加高加宽、字号加大，不再像被压扁；向导文字从默认宋体换成微软雅黑、标题栏改成和页面一致的奶油粉，不再有青蓝色标题栏和宋体小字",
+            "管理窗口侧栏：「新建分类」和「未分类」拉开距离；「同步」那一组上方加了「工具」标题，和「资料库」「整理」一致；分类多时工具组吸在侧栏底部，设置和检查更新不用滚到底",
+            "热键面板的正文预览不再悬停自动弹出（太突兀）：点选中行上的眼睛按钮或按 `→` 手动打开，点预览右上角的 × 或按 `←` 收起；设置里的「悬停预览正文」开关随之去掉"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.1.10",
       "date": "2026-12-12",
@@ -171,34 +192,6 @@
           "title": "修复",
           "items": [
             "同步：还没填完 GitHub / 文件夹 / WebDAV 配置时不再自动同步报错，改为显示「未配置」。"
-          ]
-        }
-      ]
-    },
-    {
-      "version": "0.1.1",
-      "date": "2026-12-11",
-      "summary": "",
-      "sections": [
-        {
-          "title": "新增",
-          "items": [
-            "`Ctrl+Alt+S` 改为弹出轻量收藏窗口。"
-          ]
-        },
-        {
-          "title": "改进",
-          "items": [
-            "全新界面，深浅两套主题跟随系统。",
-            "面板：统一的选中高亮，使用次数改为徽章。",
-            "设置页重做：同步方式卡片、配置与状态分栏，自绘下拉框。",
-            "微信 / QQ 等应用中，面板改为贴近最后一次点击位置弹出。"
-          ]
-        },
-        {
-          "title": "修复",
-          "items": [
-            "变量填写层半透明。"
           ]
         }
       ]
