@@ -1,12 +1,41 @@
 {
-  "version": "0.1.9",
-  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.9/Prompt.HUD_0.1.9_x64-setup.exe",
-  "sha256": "8cfd4be26148b135afe9a51ec33b6304d4b5a3156f3345c0fd3187a680c80197",
-  "size": 1830104,
-  "notes": "修复更新小气泡偶尔缺一块。",
-  "published": "2026-12-11T19:40:16+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.9",
+  "version": "0.1.10",
+  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.10/Prompt.HUD_0.1.10_x64-setup.exe",
+  "sha256": "246284c4f25aa9c15703bb5775c9eefa4ab15909b09bdb2442b2a454cca5381a",
+  "size": 1959362,
+  "notes": "一次大更新：最近删除和历史版本、多选批量处理、热键面板和管理窗口改版、糖果风安装向导。",
+  "published": "2026-12-12T01:54:56+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.10",
   "changelog": [
+    {
+      "version": "0.1.10",
+      "date": "2026-12-12",
+      "summary": "一次大更新：最近删除和历史版本、多选批量处理、热键面板和管理窗口改版、糖果风安装向导。",
+      "sections": [
+        {
+          "title": "新增",
+          "items": [
+            "最近删除：删掉的提示词保留 30 天，可以恢复，删除后也能马上撤销",
+            "历史版本：每条提示词保留最近 7 个版本，可以随时恢复",
+            "多选：列表顶部有「多选」按钮，也可以 Ctrl / Shift 点选、Ctrl+A 全选；选中后可以批量移动分类、置顶、加标签、导出、删除，或直接拖到左侧分类上",
+            "提示词条目支持右键菜单，常用操作一键完成；也可以创建副本",
+            "分类可以自选图标（24 个）和颜色（8 种马卡龙色）",
+            "导入 Markdown 时发现重复，可以选跳过、覆盖或都保留",
+            "热键面板可以拖右下角调大小并记住；悬停 0.6 秒预览全文；输入 `#标签` 按标签搜索",
+            "设置里可以隐藏快捷键提示"
+          ]
+        },
+        {
+          "title": "改进",
+          "items": [
+            "变量填写弹窗重做：显示第几项、自动长高、Ctrl+Enter 插入、实时预览、记住上次填写的内容",
+            "热键面板和管理窗口的选中、悬停、分隔线、提示气泡统一成糖果风",
+            "检查更新、托盘和更新小气泡都显示准确的下载大小（MB）",
+            "安装向导全部换成糖果风：奶油粉页面、粉色按钮、便签宝插图"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.1.9",
       "date": "2026-12-12",
@@ -170,24 +199,6 @@
           "title": "修复",
           "items": [
             "变量填写层半透明。"
-          ]
-        }
-      ]
-    },
-    {
-      "version": "0.1.0",
-      "date": "2026-12-10",
-      "summary": "Prompt HUD for Windows 预览版。",
-      "sections": [
-        {
-          "title": "新增",
-          "items": [
-            "在任意输入框单击右 Ctrl 呼出提示词面板（可在设置里改）。",
-            "键盘或鼠标选择，回车插入，`Shift+Enter` 只复制。",
-            "分类、标签、置顶、拼音搜索、使用统计、久未使用整理。",
-            "模板变量：`{{selection}}` `{{clipboard}}` `{{date}}` `{{time}}` `{{input:名称}}`。",
-            "JSON / Markdown 导入导出，每日自动备份。",
-            "同步：GitHub 私有仓库 / 同步文件夹 / WebDAV。"
           ]
         }
       ]
