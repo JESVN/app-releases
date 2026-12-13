@@ -1,12 +1,42 @@
 {
-  "version": "0.1.15",
-  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.15/Prompt.HUD_0.1.15_x64-setup.exe",
-  "sha256": "e6da5600e869616728de65a62e1b8fd42eca12d161ccbf28534cb4d38b0c0711",
-  "size": 2111299,
-  "notes": "新手引导重做成手把手的 5 步练习；收藏面板能挑全部分类；热键面板不再被鼠标「抢」选中。",
-  "published": "2026-12-13T11:32:26+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.15",
+  "version": "0.1.16",
+  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.16/Prompt.HUD_0.1.16_x64-setup.exe",
+  "mirrors": [
+    "https://api.gitcode.com/api/v5/repos/www1501766557/app-releases/releases/prompt-hud-v0.1.16/attach_files/Prompt.HUD_0.1.16_x64-setup.exe/download"
+  ],
+  "sha256": "f607eeb3dffdca418fa2c85328f3cd7d0b6e0b1095f26b5926fef594f912ee34",
+  "size": 2119472,
+  "notes": "国内没开代理也能更新：新增国内下载线路，网络不稳会自动换线路接着下；还能把 Claude Code / Codex 命令格式的提示词直接转成本应用的写法。",
+  "published": "2026-12-13T17:06:45+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.16",
   "changelog": [
+    {
+      "version": "0.1.16",
+      "date": "2026-12-14",
+      "summary": "国内没开代理也能更新：新增国内下载线路，网络不稳会自动换线路接着下；还能把 Claude Code / Codex 命令格式的提示词直接转成本应用的写法。",
+      "sections": [
+        {
+          "title": "新增",
+          "items": [
+            "能认出 Claude Code / Codex 的斜杠命令文件（以及 Cursor 的 `.mdc` 规则），转成本应用的写法：开头的 description、argument-hint 等信息删掉，只留标签；`$ARGUMENTS`、`$1` 这类参数变成插入时要填的输入项，代码块里的不动；从文件夹导入时自动转换，导入前列出每条改了什么、哪些句子需要你自己看一下；编辑器里粘贴或打开这种格式时，正文上方出现「转换格式」按钮，先看改动再确认，转换后可以撤销（`Ctrl+Z`）"
+          ]
+        },
+        {
+          "title": "改进",
+          "items": [
+            "检查更新和下载新版本先走国内线路（GitCode），不通再自动改走 GitHub，不用开代理",
+            "下载中途断了会自动换另一条线路，从断点接着下，不用从头再来",
+            "每次检查、下载走了哪条线路、为什么失败都记进日志，方便排查"
+          ]
+        },
+        {
+          "title": "安装提示",
+          "items": [
+            "这一版要先用原来的方式（GitHub）更新一次，之后的版本就能走国内线路"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.1.15",
       "date": "2026-12-13",
@@ -189,21 +219,6 @@
             "用 `Tab` 或点选切换分类时，分类栏自动滚到当前分类，不会再藏在边缘外",
             "分类栏哪一边还有没露出来的分类，哪一边就渐隐提示",
             "分类放不下时，排序按钮左边多出一个分类数按钮，点开列出全部分类和各自的提示词条数，点一下直接切换"
-          ]
-        }
-      ]
-    },
-    {
-      "version": "0.1.6",
-      "date": "2026-12-12",
-      "summary": "修复更新相关的两个小问题。",
-      "sections": [
-        {
-          "title": "修复",
-          "items": [
-            "有新版本时，左下角「新版本」后面的小红点现在一直显示，不用再悬停或点击才出现",
-            "「立即安装」等粉色按钮悬停时不再闪一下，和「检查更新」按钮一样平滑变色",
-            "更新时如果旧版本迟迟不退出，小气泡按时（12 秒）结束它，不再多等十几秒"
           ]
         }
       ]
