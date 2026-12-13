@@ -1,15 +1,40 @@
 {
-  "version": "0.1.16",
-  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.16/Prompt.HUD_0.1.16_x64-setup.exe",
+  "version": "0.1.17",
+  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.17/Prompt.HUD_0.1.17_x64-setup.exe",
   "mirrors": [
-    "https://api.gitcode.com/api/v5/repos/www1501766557/app-releases/releases/prompt-hud-v0.1.16/attach_files/Prompt.HUD_0.1.16_x64-setup.exe/download"
+    "https://api.gitcode.com/api/v5/repos/www1501766557/app-releases/releases/prompt-hud-v0.1.17/attach_files/Prompt.HUD_0.1.17_x64-setup.exe/download"
   ],
-  "sha256": "f607eeb3dffdca418fa2c85328f3cd7d0b6e0b1095f26b5926fef594f912ee34",
-  "size": 2119472,
-  "notes": "国内没开代理也能更新：新增国内下载线路，网络不稳会自动换线路接着下；还能把 Claude Code / Codex 命令格式的提示词直接转成本应用的写法。",
-  "published": "2026-12-13T17:06:45+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.16",
+  "sha256": "b446469e528d10bf1266b4c5c6dfdeca8f0ba3f94a9129ebf8ae34b375a1f1b8",
+  "size": 2124349,
+  "notes": "切换页面或关掉管理窗口再打开，正在进行的同步、导入导出、下载等操作不会再“看起来停了”。",
+  "published": "2026-12-13T18:13:18+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.17",
   "changelog": [
+    {
+      "version": "0.1.17",
+      "date": "2026-12-14",
+      "summary": "切换页面或关掉管理窗口再打开，正在进行的同步、导入导出、下载等操作不会再“看起来停了”。",
+      "sections": [
+        {
+          "title": "修复",
+          "items": [
+            "同步时切到别的页面再回来，「立即同步」按钮会一直显示「同步中…」直到完成，不会再变回可点的样子；完成后照常提示结果，只提示一次",
+            "正在同步、从远端恢复或测试连接时不能再点第二次，不会重复同步",
+            "同步按钮按进度显示「正在下载…」「正在上传…」，切页回来也显示当前这一步",
+            "托盘「立即同步」和自动同步进行时，同步页也会显示进行中；已经在同步时托盘再点不会排队再同步一遍",
+            "「从远端恢复」不再和正在进行的自动同步撞在一起，避免恢复后的数据又被合并结果覆盖",
+            "导入导出与备份页：导出、导入、立即备份、从备份恢复进行中按钮显示「正在导出…」「正在导入…」等，其余按钮暂不可点，不会同时弹出两个文件对话框；切页回来状态还在，备份列表也会刷新",
+            "最近删除：恢复、彻底删除、清空进行中不能重复点，切页回来仍显示进行中",
+            "批量删除提示词时连按删除不会重复删除、重复提示",
+            "GitHub 浏览器授权等待中切走再回来，授权码和「等待授权…」还在，不能重复发起；在别的页面完成授权后回来显示「已保存」",
+            "开机自动启动的开关切换时不再卡住界面，切换完成前不能连点",
+            "后台正在自动检查更新时点「检查更新」会直接显示「正在检查更新…」并给出结果，不再像没反应；「立即安装」连点两下不会启动两个安装程序",
+            "录制快捷键时关掉管理窗口，热键不会一直处于暂停状态",
+            "快速收藏：连按两下 Enter 不会存出两条；保存时小窗被关掉又马上重新打开，新打开的小窗不会被自动关掉"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.1.16",
       "date": "2026-12-14",
@@ -203,22 +228,6 @@
           "title": "改进",
           "items": [
             "「检查更新」页的「立即安装」按钮改成和「检查更新」按钮相同的样式和悬停效果"
-          ]
-        }
-      ]
-    },
-    {
-      "version": "0.1.7",
-      "date": "2026-12-12",
-      "summary": "分类多的时候也能看全、点到每一个分类。",
-      "sections": [
-        {
-          "title": "改进",
-          "items": [
-            "热键面板的分类栏放不下时，鼠标停在分类栏上滚动滚轮就能左右滚动",
-            "用 `Tab` 或点选切换分类时，分类栏自动滚到当前分类，不会再藏在边缘外",
-            "分类栏哪一边还有没露出来的分类，哪一边就渐隐提示",
-            "分类放不下时，排序按钮左边多出一个分类数按钮，点开列出全部分类和各自的提示词条数，点一下直接切换"
           ]
         }
       ]
