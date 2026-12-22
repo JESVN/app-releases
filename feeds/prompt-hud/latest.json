@@ -1,15 +1,34 @@
 {
-  "version": "0.1.18",
-  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.18/Prompt.HUD_0.1.18_x64-setup.exe",
+  "version": "0.1.19",
+  "url": "https://github.com/JESVN/app-releases/releases/download/prompt-hud-v0.1.19/Prompt.HUD_0.1.19_x64-setup.exe",
   "mirrors": [
-    "https://api.gitcode.com/api/v5/repos/www1501766557/app-releases/releases/prompt-hud-v0.1.18/attach_files/Prompt.HUD_0.1.18_x64-setup.exe/download"
+    "https://api.gitcode.com/api/v5/repos/www1501766557/app-releases/releases/prompt-hud-v0.1.19/attach_files/Prompt.HUD_0.1.19_x64-setup.exe/download"
   ],
-  "sha256": "3174ccfc4bb810d0e3e0f4dc8e0b178480e946fbb99cf9d6dfc0180860ce8e0b",
-  "size": 2210752,
-  "notes": "按一下热键就能在任意应用里把提示词草稿改得更清晰，不用切换到专门的优化工具。",
-  "published": "2026-12-22T08:25:05+00:00",
-  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.18",
+  "sha256": "30bae020068d6c516167fae6667eb473b0bb97380f63dc011f107b37c7132926",
+  "size": 2209991,
+  "notes": "修复热键面板插入提示词后不自动关闭的问题，管理窗口只保留一个搜索框。",
+  "published": "2026-12-22T16:15:10+00:00",
+  "release_url": "https://github.com/JESVN/app-releases/releases/tag/prompt-hud-v0.1.19",
   "changelog": [
+    {
+      "version": "0.1.19",
+      "date": "2026-12-23",
+      "summary": "修复热键面板插入提示词后不自动关闭的问题，管理窗口只保留一个搜索框。",
+      "sections": [
+        {
+          "title": "修复",
+          "items": [
+            "修复热键面板插入提示词后先隐藏再自动出现、且右上角关闭钮失效只能退出应用的问题：选中提示词插入或复制后直接关闭面板并把焦点还给原输入框，不再自动重现；面板打开后失焦仍保持常驻"
+          ]
+        },
+        {
+          "title": "改进",
+          "items": [
+            "管理窗口去掉侧栏重复的「搜索全部提示词」按钮，只保留列表顶部的搜索框；`Ctrl+F` / `Ctrl+K` 仍可从任意页面切回全部提示词并聚焦搜索框"
+          ]
+        }
+      ]
+    },
     {
       "version": "0.1.18",
       "date": "2026-12-22",
@@ -224,19 +243,6 @@
             "热键面板和管理窗口的选中、悬停、分隔线、提示气泡统一成糖果风",
             "检查更新、托盘和更新小气泡都显示准确的下载大小（MB）",
             "安装向导全部换成糖果风：奶油粉页面、粉色按钮、便签宝插图"
-          ]
-        }
-      ]
-    },
-    {
-      "version": "0.1.9",
-      "date": "2026-12-12",
-      "summary": "修复更新小气泡偶尔缺一块。",
-      "sections": [
-        {
-          "title": "修复",
-          "items": [
-            "一键更新时右下角的小气泡偶尔只显示一部分、像被别的窗口挡住：现在等气泡完整画好再显示，每一步变化都整张重画"
           ]
         }
       ]
